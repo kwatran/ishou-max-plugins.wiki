@@ -1,1 +1,1 @@
-Installing Kage
+[[Installing Kage]]
