@@ -13,10 +13,10 @@ When you open Kage, there is an option section. The option section will allow yo
     4. Material #87 has been renamed to 04-白 to match the MultiSub
     5. Material #88 does not have a name on the MultiSub so the MultiSub Slot 5 has been renamed to Material #88
 3. **マテリアルを自動にセレクトする** - Check this option to automatically select the submaterial in the Slate Material Editor
-    * When selecting an object face, it is often difficult to know which material was assigned in the Slate Material Editor  ![](https://s3-ap-northeast-1.amazonaws.com/ishou-unity/option03-subselector01.jpg.jpg)
-    * When this option is selected, the selected submaterial will have a white line around it on the Slate Material Editor  ![](https://s3-ap-northeast-1.amazonaws.com/ishou-unity/option03-subselector02.jpg.jpg)
-    ![](https://s3-ap-northeast-1.amazonaws.com/ishou-unity/option03-subselector03.jpg.jpg)
-    ![](https://s3-ap-northeast-1.amazonaws.com/ishou-unity/option03-subselector04.jpg.jpg)
+    * When selecting an object face, it is often difficult to know which material was assigned in the Slate Material Editor  ![](https://s3-ap-northeast-1.amazonaws.com/ishou-unity/option03-subselector01.jpg)
+    * When this option is selected, the selected submaterial will have a white line around it on the Slate Material Editor  ![](https://s3-ap-northeast-1.amazonaws.com/ishou-unity/option03-subselector02.jpg)
+    ![](https://s3-ap-northeast-1.amazonaws.com/ishou-unity/option03-subselector03.jpg)
+    ![](https://s3-ap-northeast-1.amazonaws.com/ishou-unity/option03-subselector04.jpg)
 4. **マップ** - Click this button to rename objects in case you do you not have Option #2 checked.
 5. **ズーム** - Check this option in order to automatically zoom into the selected submaterial on the Slate Material Editor
 
