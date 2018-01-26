@@ -19,4 +19,4 @@ When you open Kage, there is an option section. The option section will allow yo
     ![](https://s3-ap-northeast-1.amazonaws.com/ishou-unity/option03-subselector04.jpg)
 4. **マップ** - Click this button to rename objects in case you do you not have Option #2 checked.
 5. **ズーム** - Check this option in order to automatically zoom into the selected submaterial on the Slate Material Editor
-
+![](https://s3-ap-northeast-1.amazonaws.com/ishou-unity/option04-subselectorzoom.jpg)
