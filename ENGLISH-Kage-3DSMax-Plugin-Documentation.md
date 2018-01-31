@@ -5,3 +5,6 @@
 [[Import Max Objects Into Scene]]
 
 [[Export Max Objects From Scene]]
+
+[[View Tools]]
+
