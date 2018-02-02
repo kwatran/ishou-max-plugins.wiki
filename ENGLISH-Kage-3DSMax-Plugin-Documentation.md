@@ -8,3 +8,5 @@
 
 [[View Tools]]
 
+[[Localize Mapping Files]]
+
