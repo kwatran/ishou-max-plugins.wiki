@@ -8,6 +8,8 @@
 
 [[View Tools]]
 
+[[Kage Scene Explorer]]
+
 [[Localize Mapping Files]]
 
 [[Clone Copy Message]]
