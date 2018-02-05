@@ -10,3 +10,6 @@
 
 [[Localize Mapping Files]]
 
+[[Clone Copy Message]]
+
+[[Import Mapping File Drag N Drop]]
