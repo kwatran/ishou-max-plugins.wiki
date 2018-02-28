@@ -1,17 +1,17 @@
-[[Installing Kage]]
+1. [[Installing Kage]]
 
-[[Kage Options]]
+2. [[Kage Options]]
 
-[[Import Max Objects Into Scene]]
+3. [[Import Max Objects Into Scene]]
 
-[[Export Max Objects From Scene]]
+4. [[Export Max Objects From Scene]]
 
-[[View Tools]]
+5. [[View Tools]]
 
-[[Kage Scene Explorer]]
+6. [[Kage Scene Explorer]]
 
-[[Localize Mapping Files]]
+7. [[Localize Mapping Files]]
 
-[[Clone Copy Message]]
+8. [[Clone Copy Message]]
 
-[[Import Mapping File Drag N Drop]]
+9. [[Import Mapping File Drag N Drop]]
