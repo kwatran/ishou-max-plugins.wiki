@@ -7,7 +7,7 @@ When you open Kage, there is an option section. The option section will allow yo
 1. **影を自動に開く** - Check this option in order to automatically open Kage when you open 3dsMax
 2. **スレートマテリアルレネーム** - Check this option in order to automatically rename objects in the Slate Material Editor according to its mapping file name.
 ![](https://s3-ap-northeast-1.amazonaws.com/ishou-unity/option02-material-rename.jpg)
-    1. Material #84 has been renamed to 01-黒 to match the MultiSub
+    1. <span style="color:blue">Material #84</span> has been renamed to <span style="color:blue">01-黒</span> to match the MultiSub
     2. Material #85 has been renamed to 02-サテン to match the MultiSub
     3. Material #86 has been renamed to 03-ダークブルー to match the MultiSub
     4. Material #87 has been renamed to 04-白 to match the MultiSub
