@@ -8,7 +8,7 @@ Please download the [Kage Installer from here](https://s3-ap-northeast-1.amazona
 
 [[ENGLISH Kage 3DSMax Plugin Documentation]]
 
-日本語　KAGE 3DSMax Plugin 文書化
+[[日本語　KAGE 3DSMax Plugin 文書化]]
 
 ## Technical
 
