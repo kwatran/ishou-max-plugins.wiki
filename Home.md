@@ -12,6 +12,6 @@ ENGLISH [[Kage 3DSMax Plugin Documentation]]
 
 ## Technical
 
-ENGLISH Details
+[[ENGLISH Details]]
 
-日本語諸訳
+[[日本語諸訳]]
