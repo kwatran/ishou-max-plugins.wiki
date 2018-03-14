@@ -1,0 +1,12 @@
+The scripts folder is where the heart of the Kage program lies. There are a lot of script files so it's easy to be overwhelmed. Also, the organization is a little bit messy as the program grew over time to something I didn't expect.
+
+Here are the main scripts to be concerned with:
+
+1. [_rollout.ms](https://github.com/kwatran/ishou-max-plugins/blob/master/maxscript/scripts/_rollout.ms) - This is the main Kage user interface. All the Kage functions are linked to this file in some way.
+2. [rollout_export.ms](https://github.com/kwatran/ishou-max-plugins/blob/master/maxscript/scripts/rollout_export.ms) - This is the Export Dialogue box. It also contains the functions for exporting objects from 3DSMax.
+3. [rollout_import.ms](https://github.com/kwatran/ishou-max-plugins/blob/master/maxscript/scripts/rollout_import.ms) and [import_files.ms](https://github.com/kwatran/ishou-max-plugins/blob/master/maxscript/scripts/import_files.ms) - This is the Import Dialogue box. It contains functions related to importing data.
+4. [material_map_rename.ms](https://github.com/kwatran/ishou-max-plugins/blob/master/maxscript/scripts/material_map_rename.ms) - This script is related to renaming slate material views.
+5. [sme_view_load.ms](https://github.com/kwatran/ishou-max-plugins/blob/master/maxscript/scripts/sme_view_load.ms) and [sme_view_save.ms](https://github.com/kwatran/ishou-max-plugins/blob/master/maxscript/scripts/sme_view_save.ms) - These scripts contain the logic for working with the Slate Material Editor.
+6. [localize_mapping_files.ms](https://github.com/kwatran/ishou-max-plugins/blob/master/maxscript/scripts/localize_mapping_files.ms) - This script contains the function to gather all mapping files into the project.
+7. [callbacks.ms](https://github.com/kwatran/ishou-max-plugins/blob/master/maxscript/scripts/callbacks.ms) - Callbacks are functions that are called after an action is taken in 3DSMax. For example, when a user selects an object, a callback script is called to select the same object in either the slate material view or the Kage treeview.
+8. [sme_callbacks.ms](https://github.com/kwatran/ishou-max-plugins/blob/master/maxscript/scripts/sme_callbacks.ms) - This file contains the function to select a node in the slate material editor automatically when an object is either selected in the scene or the submaterial editor.
