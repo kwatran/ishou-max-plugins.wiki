@@ -2,14 +2,14 @@
 
 The folder structure of the Kage Plugin is broken up into 3 main folders:
 
-[[installer Folder]]
+[[installer Folder]] (English)
 
-[[macroscripts Folder]]
+[[macroscripts Folder]] (English)
 
-[[scripts Folder]]
+[[scripts Folder]] (English)
 
 Within each folder are different script files.
 
 ## Walkthroughs of Kage Scripts
 
-[[material_map_rename.ms]]
+[[material_map_rename.ms]] (English / 日本語)
