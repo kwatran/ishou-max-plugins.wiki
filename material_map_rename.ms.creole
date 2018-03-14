@@ -82,13 +82,6 @@ fn process_material nstring ml m = (
         process_material nstring ml m.bump_map
       )
     )
-
-    -- if not has_smtn do (
-    --   print ("TESTING" + ml.name)
-    --   print (classOf ml)
-    --   format "object % mapped but no file\n" (m as string)
-    --   showProperties m
-    -- )
   )
 )
 ```
