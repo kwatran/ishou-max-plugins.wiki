@@ -21,3 +21,14 @@ The purpose of this script is to use the Kage import function without opening Ka
 ### toggleClone.mcr
 
 The purpose of this script is to use the Kage clone function without opening Kage.
+
+## About Macroscripts
+
+At the top of each macroscript is a description used by 3DSMax. For example:
+
+	category:"Kage" 
+	toolTip:"インポート" 
+	buttonText:"Open/Close Import"
+	icon:#("kagemain", 3)
+
+This description is used to create shortcuts in 3DS Max.
