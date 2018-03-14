@@ -1,4 +1,6 @@
 ** This is a walkthrough of renaming Slate Material Nodes. This function is available in Kage under Options **
+
+
 ** 下記はスレートマテリアルビューのリネーム機能のスクリプトが説明します（KAGEのオプション）。 **
 
 ```maxscript
