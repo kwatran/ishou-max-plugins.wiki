@@ -209,15 +209,16 @@ for sm in mmList do (
   )
 ```
 
+The above is the main logic of the script, looping through each Multimaterial object and renaming the related mapping files.
+
+上記はスクリプトのメイン論理関数です。オブジェクトをループして、マッピングファイルをリネームします。
+
 
 ```maxscript
   if userSubMsg != "" do (
     user_msg += "\nMaterial Map Renaming Summary for " + sm.name + "\n"
     user_msg += userSubMsg
   )
-```
-
-```
   -- for messages over the count, just append summary
   if overCount > 0 do (
     user_msg += "他は" + (overCount as string) + "の名前を変更した" + "\n"
@@ -225,7 +226,9 @@ for sm in mmList do (
 )
 ```
 
+The script is finish, and a final message is created.
 
+スクリプトを終わりました、終わりメセージを作っています。
 
 ```maxscript
 for sm in mmList do (
@@ -249,3 +252,7 @@ for sm in mmList do (
   )
 )
 ```
+
+This is one final function that is added to rename Multimaterial paths that didn't have a name.
+
+上記は最後の直したことです。Multimaterialの名前がなったら、新しいネームを許可します。
