@@ -7,25 +7,33 @@
 NAME_LIMIT = 10
 ```
 
+This is a variable declaration. The NAME_LIMIT variable will limit the length of characters in when renaming objects.
+
+上記は変数宣言です。この変数はリーネム字の限界です。例えば、「Material #3929」は「Material #]になります。
 
 ```maxscript
 displayLog = false
 changeCount = 0
 user_msg = ""
 maxCount = 20
-```
-
-```maxscript
 usedNames = #()
-```
-
-```maxscript
 RENAME_MAPS = true
 ```
+
+The above are other variable declarations. See below script to see how they are used.
+
+上記は他の変数宣言です。
 
 
 ```maxscript
 mmAllList = for o in material.classes where (o as string) == "Multimaterial" collect (getClassInstances o processAllAnimatables:true)
+```
+
+This will gather all multimaterials.
+
+MultiMaterialを集まるのスクリプトです。
+
+```maxscript
 mmList = (for o in sceneMaterials where classof(o) == Multimaterial collect o)
 for matType in mmAllList do (
   for o in matType do (
@@ -34,6 +42,9 @@ for matType in mmAllList do (
 )
 ```
 
+This will loop through all the Multimaterials and create a unique list. The reason you need to create a unique list is because MaxScript often has many duplicated Multimaterials depending on how many times you've opened and closed the project.
+
+Multimaterialリストをループします。新しいユニークのオブジェクトのリストを作っています。
 
 ```maxscript
 fn process_material nstring ml m = (
@@ -88,7 +99,9 @@ fn process_material nstring ml m = (
 )
 ```
 
+This is a function that will take an action depending on what type of mapping file is being used. Each mapping file type has a different set of properties.
 
+上記の関数はマッピングファイルのタイプについて、プロパティをロードします。
 
 ```maxscript
 for sm in mmList do (
